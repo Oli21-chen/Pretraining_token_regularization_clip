@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Jupyter / IDE
+.ipynb_checkpoints/
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Hugging Face cache (downloaded alongside local model dir)
+clip-model/.cache/
+
+# CLIP weights — too large for GitHub (download from Hugging Face; see README)
+clip-model/pytorch_model.bin
+clip-model/flax_model.msgpack
+clip-model/*.safetensors
+
+# Flickr8k dataset (not redistributable; obtain separately)
+data/
+
+# Training artifacts (regenerate locally or use Git LFS if you must version them)
+models/
+runs/
+outputs/
+
+# Logs and temp files
+*.log
+*.tmp
